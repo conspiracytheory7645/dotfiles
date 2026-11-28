@@ -1,0 +1,20 @@
+themes:
+  - name: "gruvbox-material-hard"
+    colors:
+      - "#1D2021"  # bg0_hard (Background)
+      - "#282828"  # bg0
+      - "#32302F"  # bg1
+      - "#3C3836"  # bg2
+      - "#504945"  # bg3
+      - "#665C54"  # bg4
+      - "#7C6F64"  # bg5
+      - "#928374"  # gray
+      - "#D4BE98"  # fg (Foreground)
+      - "#DDC7A1"  # fg1
+      - "#EA6962"  # red
+      - "#A9B665"  # green
+      - "#D8A657"  # yellow
+      - "#7DAEA3"  # blue
+      - "#D3869B"  # purple
+      - "#E78A4E"  # orange
+      - "#89B482"  # aqua
