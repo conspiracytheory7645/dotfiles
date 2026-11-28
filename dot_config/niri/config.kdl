@@ -680,6 +680,12 @@ debug {
   honor-xdg-activation-with-invalid-serial
 }
 
+gestures {
+    hot-corners {
+        off
+    }
+}
+
 spawn-at-startup "noctalia"
 
 
