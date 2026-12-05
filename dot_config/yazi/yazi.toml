@@ -6,10 +6,14 @@ edit = [
   { run = "nvim %s", block = true, for = 'unix' }
 ]
 pdf-open = [
-{ run = "zathura %s", block = true, for = 'unix' }
+{ run = "zathura %s & disown", block = true, for = 'unix' }
+]
+img-open = [
+{ run = "imv %s & disown", block = true, for = 'unix' }
 ]
 
 [open]
 prepend_rules = [
-{ url = "*.pdf", use = "pdf-open" }
+{ url = "*.pdf", use = "pdf-open" },
+{ mime = "image/*", use = "img-open" }
 ]

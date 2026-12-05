@@ -2,7 +2,15 @@
 dark = "noctalia"
 light = "noctalia"
 
+[app]
+overall = { bg = "#272e33", fg = "#d3c6aa"}
+
+[mgr]
+cwd = { fg = "#83c092"}
+find_keyword = { bg = "#e67e80", fg = "#272e33" }
+
 [indicator]
+current = { fg = "#272e33", bg = "#a7c080" }
 padding = { open = "▐", close = "▌" }
 
 [status]
