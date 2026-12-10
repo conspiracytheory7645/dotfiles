@@ -25,7 +25,20 @@ function gruvpc() {
   gowall convert "$1" -t gruvbox-material-hard --output "/home/abhishekpaul/Pictures/gruvbox-wallpapers/$1"
 }
 
-alias ch='cd /home/abhishekpaul/'
+function everforest-hard() {
+  gowall convert "$1" -t everforest-hard --output "$2"
+}
+
 alias syncthing='systemctl --user start syncthing.service'
 alias syncthing-stop='systemctl --user stop syncthing.service'
 alias oo='cd /home/abhishekpaul/vault_arrakis'
+
+# Check if ssh-agent is running, start it if not
+if [ -z "$SSH_AUTH_SOCK" ]; then
+   eval "$(ssh-agent -s)" > /dev/null
+fi
+
+export EDITOR=nvim
+
+# Automatically add key (if not already added)
+ssh-add -l > /dev/null 2>&1 || ssh-add ~/.ssh/id_ed25519 > /dev/null 2>&1
